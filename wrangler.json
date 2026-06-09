@@ -1,0 +1,16 @@
+{
+	"compatibility_date": "2025-10-08",
+	"main": "src/index.ts",
+	"name": "9172-2618-1279-1789",
+	"upload_source_maps": true,
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_id": "0df0da3c-520e-46a4-8239-85f405af3fb4",
+			"database_name": "iot_db"
+		}
+	],
+	"observability": {
+		"enabled": true
+	}
+}
